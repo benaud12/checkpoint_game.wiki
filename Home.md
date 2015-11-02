@@ -7,4 +7,6 @@
 
 ###Day 1
 
-Decision made to go with Angular front-end and Rails/psql db back-end. Ionic used along with Angular to adapt the app for mobile use. Pushr will be implemented for real-time updates.
+Unsure whether to go with technologies we know, i.e. Angular & Rails, or to try Firebase.
+
+Decision made to play around building basic apps in Firebase and discuss our findings tomorrow.
