@@ -26,3 +26,11 @@ https://github.com/RadiusNetworks/scavenger-hunt-ios-os
 >The iBeacon Scavenger Hunt lets you set up your own custom scavenger hunt game for iOS and Android devices. Simply place iBeacons at target locations, and configure their identifiers with the app.
 
 >You may either create a custom app based on our open source examples for Android and iOS, or by use our own app available in the app stores. If you decide to use our app you can set up an 8-digit hunt code to share with your particpants. Your scavenger hunt can be up and going in just a couple of hours!
+
+#####Check-in APIs
+
+http://blog.newsplore.com/2011/03/23/a-comparison-of-places-apis
+
+> In this post I’ll draw a side-by-side comparison of the main features provided by the major Places API providers today.
+
+
