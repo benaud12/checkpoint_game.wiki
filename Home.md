@@ -5,6 +5,6 @@
   - Team play
   - Tasks / challenges at each checkpoint
 
-###Inital thoughts
+###Day 1
 
-- Possibly a Rails back-end API with an Angular front-end, implementing Pushr for real-time updates.
+Decision made to go with Angular front-end and Rails/psql db back-end. Ionic used along with Angular to adapt the app for mobile use. Pushr will be implemented for real-time updates.
