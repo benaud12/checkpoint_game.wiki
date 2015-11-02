@@ -9,7 +9,12 @@
 - Researching mobile friendly technologies (Michael)
 
 Michael:
-- Ionic links:
+
+A good article on some of the mobile frameworks available: http://www.gajotres.net/top-7-mobile-application-html5-frameworks/
+
+If we're going to be using Angular it seems that Ionic would be the most logical choice as it was built around Angular and should be relatively familiar. Also, due to the above it can be tested using Karma and Protractor.
+
+Useful Ionic links:
   - http://ionicframework.com/docs/
 
 
