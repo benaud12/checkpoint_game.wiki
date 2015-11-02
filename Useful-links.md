@@ -6,7 +6,7 @@ Bad news:
 
 >Thanks for your interest in the Geocaching public API. At the current time, we are no longer accepting new requests for API access.
 
-Opencaching - this could be our thing
+Opencaching - this could be our thing - not sure about UK though
 
 http://opencaching.pl/okapi/introduction.html
 
