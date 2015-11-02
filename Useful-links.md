@@ -37,4 +37,6 @@ http://blog.newsplore.com/2011/03/23/a-comparison-of-places-apis
 
 https://developers.google.com/places/ios-api/
 
+http://www.1stwebdesigner.com/distance-finder-google-maps-api/
 
+> In this tutorial I will show you how to add some of these features to your site. I will be using the Google Maps Javascript API v3 (the newest version).
