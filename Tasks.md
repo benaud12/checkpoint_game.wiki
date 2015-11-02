@@ -14,7 +14,6 @@ PM:
 
 Basic sketch of MVP UI:
 
-![image](http://imgur.com/xMfXNgA)
-
+![image](http://i.imgur.com/xMfXNgA.jpg?1)
 
 
