@@ -33,4 +33,8 @@ http://blog.newsplore.com/2011/03/23/a-comparison-of-places-apis
 
 > In this post I’ll draw a side-by-side comparison of the main features provided by the major Places API providers today.
 
+#####Google's proposition
+
+https://developers.google.com/places/ios-api/
+
 
