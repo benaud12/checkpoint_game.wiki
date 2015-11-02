@@ -20,5 +20,8 @@ If we're going to be using Angular it seems that Ionic would be the most logical
 Useful Ionic links:
   - http://ionicframework.com/docs/
 
+Firebase:
+  - A core concept of the Firebase database is that every piece of data has its own URL.
+
 
 
