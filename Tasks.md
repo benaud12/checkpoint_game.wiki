@@ -2,7 +2,7 @@
 
 ###Week1
 
-Monday:
+####Monday:
 
 - Looking into existing technology / projects implementing geolocation (Yana)
 - Researching Pushr (Anthony)
