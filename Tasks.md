@@ -8,7 +8,7 @@
 - Researching Pushr (Anthony)
 - Researching mobile friendly technologies (Michael)
 
-Michael:
+#####Michael:
 
 A good article on some of the mobile frameworks available: http://www.gajotres.net/top-7-mobile-application-html5-frameworks/
 
