@@ -27,3 +27,9 @@ https://github.com/Benaud12/checkpoint_game/
 Dashboard page: https://checkpoint-game.firebaseio.com/
 
 Web app page: https://checkpoint-game.firebaseapp.com/
+
+### Start Chrome in a mode allowing location access from locally-served files
+
+```
+open -a "Google Chrome" --args --allow-file-access-from-files
+```
