@@ -11,14 +11,14 @@ The game is built using [Firebase](https://www.firebase.com). Apps are hosted as
 ## Links
 
 ### Original Firebase test (obsolete)
-https://resplendent-torch-5391.firebaseapp.com/
+Web app page: https://resplendent-torch-5391.firebaseapp.com/
 https://github.com/Benaud12/firebase_testing
 
 ### Test app
-https://test-checkpoint-game.firebaseio.com/
-https://test-checkpoint-game.firebaseapp.com/
+Dashboard page: https://test-checkpoint-game.firebaseio.com/
+Web app page: https://test-checkpoint-game.firebaseapp.com/
 https://github.com/Benaud12/checkpoint_game/
 
 ### Live app
-https://checkpoint-game.firebaseio.com/
-https://checkpoint-game.firebaseapp.com/
+Dashboard page: https://checkpoint-game.firebaseio.com/
+Web app page: https://checkpoint-game.firebaseapp.com/
