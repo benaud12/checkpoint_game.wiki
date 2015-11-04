@@ -1,8 +1,8 @@
-##Research tasks
+# Standups and tasks
 
-###Week1
+## Week1
 
-#####Monday
+### Monday
 
 AM:
 - Looking into existing technology / projects implementing geolocation (Yana)
@@ -16,4 +16,7 @@ Basic sketch of MVP UI:
 
 ![image](http://i.imgur.com/xMfXNgA.jpg?1)
 
+### Tuesday
+
+![image](https://raw.githubusercontent.com/Benaud12/checkpoint_game/master/img/20151104_105932.jpg)
 
