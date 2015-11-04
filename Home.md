@@ -6,7 +6,7 @@
   - Team play
   - Tasks / challenges at each checkpoint
 
-The game is built using [Firebase](https://www.firebase.com).
+The game is built using [Firebase](https://www.firebase.com). Apps are hosted as subdomains of `firebaseapp.com`, the control dashboard is available at `firebaseio.com`.
 
 ## Links
 
