@@ -20,12 +20,8 @@ https://github.com/Benaud12/firebase_testing
 
 Dashboard page: https://test-checkpoint-game.firebaseio.com/
 
-Web app page: https://test-checkpoint-game.firebaseapp.com/
-
 https://github.com/Benaud12/checkpoint_game/
 
 ### Live app
 
 Dashboard page: https://checkpoint-game.firebaseio.com/
-
-Web app page: https://checkpoint-game.firebaseapp.com/
