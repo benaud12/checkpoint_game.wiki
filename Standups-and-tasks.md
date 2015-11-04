@@ -1,5 +1,3 @@
-# Standups and tasks
-
 ## Week1
 
 ### Monday
