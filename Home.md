@@ -7,4 +7,8 @@
   - Tasks / challenges at each checkpoint
 
 The game is built using [Firebase](https://www.firebase.com).
+
+## Links
+
+Here is the Firebase-hosted app: https://resplendent-torch-5391.firebaseapp.com/ and the repo that comes from: https://github.com/Benaud12/firebase_testing
  
