@@ -10,6 +10,10 @@ The game is built using [Firebase](https://www.firebase.com). Apps are hosted as
 
 ## Links
 
+### Waffle board
+
+https://waffle.io/Benaud12/checkpoint_game
+
 ### Original Firebase test (obsolete)
 
 Web app page: https://resplendent-torch-5391.firebaseapp.com/
